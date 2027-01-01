@@ -68,14 +68,17 @@
   var navLinks = $$('.nav-links a');
   var sections = navLinks.map(function (a) { return $(a.getAttribute('href')); }).filter(Boolean);
   if ('IntersectionObserver' in window && sections.length) {
+    var heroEl = $('#top');
     var spyIO = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (!en.isIntersecting) return;
+        var id = en.target.id === 'top' ? '' : en.target.id;
         navLinks.forEach(function (a) {
-          a.classList.toggle('is-current', a.getAttribute('href') === '#' + en.target.id);
+          a.classList.toggle('is-current', id !== '' && a.getAttribute('href') === '#' + id);
         });
       });
     }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    if (heroEl) spyIO.observe(heroEl);
     sections.forEach(function (s) { spyIO.observe(s); });
   }
 
@@ -88,7 +91,7 @@
     var hero = canvas.parentElement;
     var W = 0, H = 0, dpr = 1, particles = [], raf = null, running = false;
     var mouse = { x: -9999, y: -9999 };
-    var COLORS = ['111,238,214', '233,186,102', '124,201,94'];
+    var COLORS = ['138,220,110', '236,185,95', '190,235,150'];
 
     function resize() {
       var rect = hero.getBoundingClientRect();
@@ -127,7 +130,7 @@
           var d2 = dx * dx + dy * dy;
           if (d2 < maxD * maxD) {
             var alpha = (1 - Math.sqrt(d2) / maxD) * 0.26;
-            ctx.strokeStyle = 'rgba(96,222,196,' + alpha.toFixed(3) + ')';
+            ctx.strokeStyle = 'rgba(120,206,104,' + alpha.toFixed(3) + ')';
             ctx.lineWidth = 0.7;
             ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
           }
@@ -137,7 +140,7 @@
         var md2 = mdx * mdx + mdy * mdy;
         if (md2 < 19600) {
           var ma = (1 - Math.sqrt(md2) / 140) * 0.42;
-          ctx.strokeStyle = 'rgba(233,186,102,' + ma.toFixed(3) + ')';
+          ctx.strokeStyle = 'rgba(236,185,95,' + ma.toFixed(3) + ')';
           ctx.lineWidth = 0.8;
           ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
         }
