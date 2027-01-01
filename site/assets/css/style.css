@@ -844,7 +844,7 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 .footer { background: #040f0a; border-top: 1px solid var(--line); padding-top: 76px; }
 .footer-main { display: grid; grid-template-columns: 1.5fr 0.9fr 0.9fr 1.3fr; gap: 40px; }
 .footer-brand p { margin-top: 20px; color: #84a196; font-size: 0.92rem; line-height: 1.95; }
-.footer .brand-logo { height: 38px; }
+.footer .brand-logo { height: 46px; }
 .footer-col h4 { margin-bottom: 18px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.14em; color: #f2faf5; }
 .footer-col a { display: block; margin-bottom: 12px; color: #84a196; font-size: 0.92rem; transition: color 0.3s, transform 0.3s; width: fit-content; }
 .footer-col a:hover { color: var(--leaf); transform: translateX(3px); }
@@ -937,6 +937,7 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
   .nav { height: 72px; }
   .brand { gap: 11px; }
   .brand-logo { height: 42px; }
+  .footer .brand-logo { height: 40px; }
   .brand-text b { font-size: 20px; }
   .brand-text small { margin-top: 4px; font-size: 8px; letter-spacing: 0.24em; }
   .section { padding: 88px 0; }
