@@ -564,6 +564,52 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 }
 .res-note b { flex: none; font-size: 1rem; font-weight: 700; color: var(--leaf); letter-spacing: 0.08em; }
 .res-note span { font-size: 0.94rem; color: var(--ink-2); line-height: 1.75; }
+.res-note-grow {
+  border-color: rgba(236, 185, 95, 0.28);
+  background: linear-gradient(180deg, rgba(236, 185, 95, 0.07), rgba(236, 185, 95, 0.02));
+}
+.res-note-grow b { color: var(--gold); }
+.res-note-grow { margin-top: 14px; }
+
+/* ---------- 算力工厂战略 ---------- */
+.factory {
+  margin-top: 56px; padding: 40px 44px 36px; border-radius: 22px;
+  border: 1px solid var(--line-2);
+  background:
+    radial-gradient(58% 90% at 0% 0%, rgba(138, 220, 110, 0.08), transparent 60%),
+    radial-gradient(50% 80% at 100% 100%, rgba(236, 185, 95, 0.08), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012));
+}
+.factory-head h3 { margin-top: 10px; font-size: 1.7rem; font-weight: 700; letter-spacing: 0.04em; color: #f6fbf7; }
+.factory-head p { margin-top: 8px; font-size: 0.94rem; color: var(--muted); line-height: 1.7; }
+.factory-axis { display: flex; align-items: center; gap: 20px; margin-top: 26px; }
+.axis-label { flex: 0 0 96px; text-align: center; padding: 10px 0; border-radius: 14px; border: 1px solid rgba(138, 220, 110, 0.3); background: rgba(138, 220, 110, 0.07); }
+.axis-label b { display: block; font-size: 1.05rem; font-weight: 700; color: var(--leaf); letter-spacing: 0.14em; }
+.axis-label small { display: block; margin-top: 4px; font-size: 11.5px; color: var(--muted); letter-spacing: 0.1em; }
+.axis-body { flex: 1; display: flex; align-items: center; gap: 14px; min-width: 0; }
+.mill-pills { flex: 1; display: grid; gap: 8px; }
+.mill-pills span {
+  padding: 8px 14px; border-radius: 10px; text-align: center; font-size: 0.9rem; letter-spacing: 0.08em;
+  color: var(--ink-2); border: 1px dashed rgba(196, 228, 176, 0.28); background: rgba(255, 255, 255, 0.03);
+}
+.mill-core, .mill-out {
+  flex: none; padding: 16px 22px; border-radius: 16px; text-align: center;
+  border: 1px solid rgba(138, 220, 110, 0.35);
+  background: linear-gradient(180deg, rgba(138, 220, 110, 0.14), rgba(138, 220, 110, 0.04));
+}
+.mill-core b, .mill-out b { display: block; font-size: 1.1rem; font-weight: 700; letter-spacing: 0.1em; color: #f2fbe9; }
+.mill-core small, .mill-out small { display: block; margin-top: 5px; font-size: 12px; color: var(--muted); letter-spacing: 0.06em; }
+.mill-out { border-color: rgba(236, 185, 95, 0.4); background: linear-gradient(180deg, rgba(236, 185, 95, 0.13), rgba(236, 185, 95, 0.04)); }
+.mill-out b { color: #fdf2d7; }
+.factory-road .road-node {
+  flex: 1; min-width: 0; text-align: center; padding: 14px 10px; border-radius: 14px;
+  border: 1px solid rgba(196, 228, 176, 0.18); background: rgba(255, 255, 255, 0.03);
+}
+.road-node b { display: block; font-size: 1rem; font-weight: 700; letter-spacing: 0.08em; color: #f6fbf7; }
+.road-node small { display: block; margin-top: 5px; font-size: 11.5px; color: var(--muted); letter-spacing: 0.05em; }
+.road-node.road-now { border-color: rgba(236, 185, 95, 0.45); background: linear-gradient(180deg, rgba(236, 185, 95, 0.12), rgba(236, 185, 95, 0.03)); }
+.road-node.road-now b { color: var(--gold); }
+.road-node.road-goal { border-color: rgba(138, 220, 110, 0.45); background: linear-gradient(180deg, rgba(138, 220, 110, 0.12), rgba(138, 220, 110, 0.03)); }
 
 /* ---------- 核心优势 Bento ---------- */
 .advantages {
@@ -922,6 +968,12 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
   .value-chain { flex-wrap: wrap; padding: 26px; gap: 8px; }
   .chain-node { flex: 1 1 38%; }
   .chain-arrow { display: none; }
+
+  .factory { padding: 30px 26px; }
+  .factory-axis { flex-direction: column; align-items: stretch; gap: 12px; }
+  .axis-label { flex: none; align-self: flex-start; padding: 8px 18px; }
+  .axis-body { flex-wrap: wrap; }
+  .factory-road .road-node { flex: 1 1 40%; }
 
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bento-main { grid-column: span 2; grid-row: auto; }
