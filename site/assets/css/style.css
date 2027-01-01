@@ -267,6 +267,8 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 .grad { color: var(--leaf); }
 .hero h1 .line:nth-child(2) .grad { color: var(--gold); }
 .hero-lead { margin-top: 30px; max-width: 590px; font-size: clamp(1rem, 1.35vw, 1.1rem); line-height: 2.05; color: #bdd3ca; }
+.hero-tagline { margin-top: 24px; font-family: var(--serif); font-weight: 700; font-size: clamp(1.02rem, 1.6vw, 1.3rem); line-height: 1.6; letter-spacing: 0.14em; color: #e6f2dc; }
+.hero-tagline + .hero-lead { margin-top: 14px; }
 .hero-actions { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px; }
 
 .hero-rail {
@@ -671,6 +673,10 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 .info-row p { margin-top: 8px; color: #d3e4dd; font-size: 0.95rem; line-height: 1.85; }
 .info-row p a { color: var(--leaf); border-bottom: 1px solid rgba(138, 220, 110, 0.35); }
 .info-row p .office-name { display: inline-block; margin-bottom: 2px; font-weight: 600; color: #f0f8ec; letter-spacing: 0.02em; }
+.config-contact { display: contents; }
+.config-contact[hidden] { display: none; }
+.config-contact .info-row:last-child { border-bottom: 0; }
+.info-row p .contact-tel { margin-left: 8px; white-space: nowrap; }
 
 
 .contact-form-wrap {

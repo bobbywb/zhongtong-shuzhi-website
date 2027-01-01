@@ -409,6 +409,17 @@
     if (cfg.phone) {
       html += '<div class="info-row"><span class="info-label">商务电话</span><p><a href="tel:' + escAttr(cfg.phone) + '">' + escHtml(cfg.phone) + '</a></p></div>';
     }
+    if (Array.isArray(cfg.offices)) {
+      cfg.offices.forEach(function (office) {
+        var contacts = Array.isArray(office.contacts) ? office.contacts : [];
+        if (!contacts.length) return;
+        var lines = contacts.map(function (c) {
+          var tel = c.phone ? '<a class="contact-tel" href="tel:' + escAttr(c.phone) + '">' + escHtml(c.phone) + '</a>' : '';
+          return (c.name ? '<b class="office-name">' + escHtml(c.name) + '</b>' : '') + tel;
+        }).join('<br />');
+        html += '<div class="info-row"><span class="info-label">' + escHtml(office.name || '联系人') + ' · 联系人</span><p>' + lines + '</p></div>';
+      });
+    }
     if (cfg.email) {
       html += '<div class="info-row"><span class="info-label">商务邮箱</span><p><a href="mailto:' + escAttr(cfg.email) + '">' + escHtml(cfg.email) + '</a></p></div>';
     }
