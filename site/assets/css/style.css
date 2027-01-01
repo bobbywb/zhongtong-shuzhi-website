@@ -611,6 +611,75 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 .road-node.road-now b { color: var(--gold); }
 .road-node.road-goal { border-color: rgba(138, 220, 110, 0.45); background: linear-gradient(180deg, rgba(138, 220, 110, 0.12), rgba(138, 220, 110, 0.03)); }
 
+/* ---------- 算力金融 · 投资方网络 ---------- */
+.invest {
+  background:
+    radial-gradient(52% 40% at 100% 8%, rgba(236, 185, 95, 0.10), transparent 62%),
+    radial-gradient(46% 38% at 0% 88%, rgba(98, 186, 94, 0.10), transparent 62%),
+    linear-gradient(180deg, #081b12 0%, #0b2216 100%);
+}
+.fin-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.fin-card {
+  position: relative; padding: 30px 32px 26px; border-radius: 18px; overflow: hidden;
+  border: 1px solid var(--line-2);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+  transition: transform 0.35s var(--ease), border-color 0.35s;
+}
+.fin-card:hover { transform: translateY(-4px); border-color: rgba(138, 220, 110, 0.4); }
+.fin-no {
+  position: absolute; top: 22px; right: 26px; font-family: var(--serif);
+  font-size: 2.4rem; font-weight: 900; line-height: 1; letter-spacing: 0.02em;
+  color: rgba(138, 220, 110, 0.18);
+}
+.fin-card h3 { font-size: 1.26rem; font-weight: 700; letter-spacing: 0.04em; color: #f2f9f0; padding-right: 90px; }
+.fin-card p { margin-top: 12px; font-size: 0.93rem; line-height: 1.9; color: var(--muted); }
+.fin-tag {
+  display: inline-block; margin-top: 14px; padding: 6px 13px; border-radius: 999px;
+  border: 1px solid rgba(138, 220, 110, 0.3); background: rgba(138, 220, 110, 0.07);
+  font-size: 12px; letter-spacing: 0.06em; color: var(--leaf);
+}
+.fin-gold .fin-no { color: rgba(236, 185, 95, 0.2); }
+.fin-gold .fin-tag { border-color: rgba(236, 185, 95, 0.32); background: rgba(236, 185, 95, 0.07); color: var(--gold); }
+.fin-gold:hover { border-color: rgba(236, 185, 95, 0.42); }
+
+.inv-network { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.inv-col { padding: 24px 28px; border-radius: 18px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.025); }
+.inv-label { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.18em; color: var(--gold); }
+.inv-pills { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.inv-pills span { padding: 12px 16px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.03); }
+.inv-pills b { display: block; font-size: 0.95rem; color: #e9f5e6; letter-spacing: 0.04em; }
+.inv-pills small { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
+
+.inv-band {
+  margin-top: 20px; padding: 26px 32px; border-radius: 18px;
+  border: 1px solid rgba(236, 185, 95, 0.3);
+  background: linear-gradient(120deg, rgba(236, 185, 95, 0.1), rgba(138, 220, 110, 0.05));
+}
+.inv-band-kicker { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.2em; color: var(--gold-soft); }
+.inv-band-text {
+  margin-top: 10px; font-family: var(--serif); font-size: 1.2rem; line-height: 1.7;
+  font-weight: 700; letter-spacing: 0.02em; color: #fdf7ea;
+}
+
+/* A1/A2 模式卡 */
+.mode-split { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 560px; }
+.mode-card {
+  padding: 16px 18px 14px; border-radius: 14px;
+  border: 1px solid rgba(138, 220, 110, 0.28);
+  background: linear-gradient(180deg, rgba(138, 220, 110, 0.08), rgba(138, 220, 110, 0.02));
+}
+.mode-card b { display: block; font-size: 1rem; color: #f2f9f0; letter-spacing: 0.04em; }
+.mode-card small { display: block; margin-top: 7px; font-size: 12.5px; line-height: 1.7; color: var(--muted); }
+.mode-no { float: right; font-family: var(--serif); font-weight: 900; font-size: 1.5rem; line-height: 1; color: rgba(138, 220, 110, 0.35); }
+.mode-gold { border-color: rgba(236, 185, 95, 0.3); background: linear-gradient(180deg, rgba(236, 185, 95, 0.08), rgba(236, 185, 95, 0.02)); }
+.mode-gold .mode-no { color: rgba(236, 185, 95, 0.4); }
+
+@media (max-width: 900px) {
+  .fin-grid { grid-template-columns: 1fr; }
+  .inv-network { grid-template-columns: 1fr; }
+  .mode-split { grid-template-columns: 1fr; }
+}
+
 /* ---------- 核心优势 Bento ---------- */
 .advantages {
   background:
