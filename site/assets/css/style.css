@@ -557,6 +557,14 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 .chain-arrow:nth-of-type(4) i { animation-delay: 0.5s; }
 .chain-arrow:nth-of-type(6) i { animation-delay: 1s; }
 
+.res-note {
+  margin-top: 56px; padding: 18px 24px; display: flex; gap: 18px; align-items: baseline;
+  border: 1px solid rgba(138, 220, 110, 0.22); border-radius: 14px;
+  background: linear-gradient(180deg, rgba(138, 220, 110, 0.07), rgba(138, 220, 110, 0.02));
+}
+.res-note b { flex: none; font-size: 1rem; font-weight: 700; color: var(--leaf); letter-spacing: 0.08em; }
+.res-note span { font-size: 0.94rem; color: var(--ink-2); line-height: 1.75; }
+
 /* ---------- 核心优势 Bento ---------- */
 .advantages {
   background:
