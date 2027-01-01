@@ -270,12 +270,12 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
 .hero h1 {
   margin-top: 32px;
   font-family: var(--serif);
-  font-size: clamp(3.05rem, 6.9vw, 6.15rem);
-  font-weight: 900; line-height: 1.18; letter-spacing: 0.02em;
+  font-size: clamp(2.3rem, 3.7vw, 3.45rem);
+  font-weight: 900; line-height: 1.28; letter-spacing: 0.02em;
   text-shadow: 0 12px 60px rgba(0, 0, 0, 0.5);
   color: #f7fbf7;
 }
-.hero h1 .line { display: block; }
+.hero h1 .line { display: block; white-space: nowrap; }
 .grad { color: var(--leaf); }
 .hero h1 .line:nth-child(2) .grad { color: var(--gold); }
 .hero-lead { margin-top: 30px; max-width: 590px; font-size: clamp(1rem, 1.35vw, 1.1rem); line-height: 2.05; color: #bdd3ca; }
@@ -1084,7 +1084,8 @@ h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
   }
   .hero-rings { right: -230px; top: 40%; width: 520px; opacity: 0.28; }
   .eyebrow { font-size: 9.5px; letter-spacing: 0.1em; padding: 8px 13px; }
-  .hero h1 { margin-top: 24px; font-size: clamp(2.5rem, 12vw, 3.4rem); line-height: 1.22; }
+  .hero h1 { margin-top: 24px; font-size: clamp(1.9rem, 8.6vw, 2.7rem); line-height: 1.3; }
+  .hero h1 .line { white-space: normal; }
   .hero-lead { margin-top: 22px; font-size: 0.95rem; line-height: 1.92; }
   .hero-actions { margin-top: 30px; }
   .hero-actions .btn { flex: 1 1 100%; }
