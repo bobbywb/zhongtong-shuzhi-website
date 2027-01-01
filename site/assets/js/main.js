@@ -51,6 +51,10 @@
     });
   }
 
+  /* 价值链动态图：用户偏好减少动效时，暂停 SVG 内的 SMIL 动画 */
+  var orbitSvg = $('.orbit-svg');
+  if (orbitSvg && reduceMotion && typeof orbitSvg.pauseAnimations === 'function') orbitSvg.pauseAnimations();
+
   /* ---------------- 2. 滚动显现 ---------------- */
   var revealEls = $$('.reveal');
   if ('IntersectionObserver' in window && !reduceMotion) {
