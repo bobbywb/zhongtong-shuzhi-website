@@ -1,0 +1,124 @@
+# 众桐数智 · 企业官网
+
+> 算力租赁 · Token 销售 · 算力设备贸易 —— 一站式 AI 算力服务
+>
+> 主体：深圳众桐溯元数智科技有限公司（品牌简称：**众桐数智**）
+
+[![Desktop Preview](docs/screenshots/desktop-hero.jpg)](docs/screenshots/desktop-full.jpg)
+
+## 项目简介
+
+为众桐数智打造的高端、专业、科技感企业官网。静态单页站点，**零框架、零构建、零外部运行时依赖**，可直接双击 `site/index.html` 本地查看，或一键部署到 GitHub Pages / 任意静态托管。
+
+### 页面结构
+
+| 区块 | 内容 |
+| --- | --- |
+| 首屏 Hero | 主标题「算力随取随用，智能即刻生长」、品牌定位、双行动引导、三大业务玻璃卡片、粒子网络 + 环形算力图 |
+| 关键词走马灯 | 算力租赁 / Token / AI 服务器 / 推理集群等业务关键词 |
+| 01 业务矩阵 | 算力租赁、Token 销售、算力设备贸易三大赛道 + 设备→算力→Token→智能价值链 |
+| 02 核心优势 | 六张 Bento 卡片：全链条闭环、灵活计费、湾区协同、合规经营、成本可控、全周期交付 |
+| 03 应用场景 | 六大场景卡片 + **30 秒选型器**（训练 / Token / 硬件三类需求 → 推荐组合 → 联动表单） |
+| 04 合作流程 | 需求诊断 → 方案与报价 → 签约与交付 → 运营与护航 |
+| 05 关于我们 | 公司简介与公开工商信息（不含成立时间与注册资本） |
+| 06 合作入口 | 四类合作方向卡片 + 表单生成结构化「合作需求单」（支持复制 / 配置邮箱后一键邮件发送） |
+| 页脚 | 品牌、业务导航、地址与版权 |
+
+### 视觉方案
+
+- **底色**：深林墨绿多段渐变（`#04120e` → `#072019` → `#061a15`），叠加翡翠光晕与少量香槟金氛围光，替换初版纯黑背景。
+- **节奏**：深 → 浅 → 深。「应用场景」采用浅鼠尾草绿 / 宣纸白区块，其中嵌入深翡翠色选型卡片作为视觉锚点，兼顾层次与阅读舒适度。
+- **强调色**：翡翠青 `#4fe6cd` + 香槟金 `#e9b662`，与品牌绿金 Logo 呼应。
+- **字体**：标题使用自托管 `Noto Serif SC`（700 / 900 子集，约 14KB / 档），正文使用系统中文字体栈。
+- **参考说明**：气质上参考了 `Huaruipage` 的深绿宝石色调、宋体大标题与留白，但结构、配色值、图形与文案均为独立设计，未照搬。
+
+![Desktop Full](docs/screenshots/desktop-full.jpg)
+
+移动端预览：
+
+<img src="docs/screenshots/mobile-hero.jpg" width="300" alt="Mobile Hero" /> <img src="docs/screenshots/mobile-full.jpg" width="300" alt="Mobile Full" />
+
+## 在线预览 / 部署
+
+- 仓库地址：<https://github.com/bobbywb/zhongtong-shuzhi-website>
+- 本地预览：直接用浏览器打开 `site/index.html`
+- 本地静态服务：`cd site && python -m http.server 8080`，访问 <http://localhost:8080>
+- GitHub Pages：仓库 Settings → Pages → Source 选择 `main` 分支 `/site` 目录，或直接把 `site/` 内容发布到任意静态托管 / CDN。
+
+## 目录结构
+
+```
+.
+├── site/                          # 可直接部署的静态站点
+│   ├── index.html
+│   └── assets/
+│       ├── css/style.css          # 设计系统与全部样式
+│       ├── js/config.js           # 联系方式配置（上线前必填）
+│       ├── js/main.js             # 交互：选型器、表单、菜单、画布、滚动动效
+│       ├── fonts/                 # Noto Serif SC 标题子集字体
+│       └── img/                   # Logo 与站内配图
+├── docs/
+│   ├── 01-群聊记录整理-待补充.md    # 微信群聊结构化整理模板（待聊天记录）
+│   ├── 02-官网内容口径与信息来源.md # 逐项文案来源、待确认事项、上线检查清单
+│   ├── 03-素材来源与授权.md         # 图片与字体授权
+│   └── screenshots/               # 桌面 / 移动端整页预览图
+├── .gitignore
+└── README.md
+```
+
+## 上线前需要完成的事项
+
+1. **填写联系方式**：编辑 `site/assets/js/config.js`，写入 `email`、`phone`、`wechat`。填写后页面自动展示，并启用表单的「通过邮件发送」按钮。
+2. **确认业务口径**：见 `docs/02-官网内容口径与信息来源.md` 第 2 节。表单为纯前端方案（生成需求单 → 复制 / 邮件），无后端存储；如需自动入库请接入后端或表单服务。
+3. **补充聊天记录（可选但重要）**：目前无法访问微信群，`docs/01-群聊记录整理-待补充.md` 已搭好整理框架（含陈柏延发言专栏），把记录放入 `docs/群聊记录/`（已加入 `.gitignore`）后即可补全并校准官网文案。
+4. **Logo 矢量源文件**：当前 Logo 为截图抠图的透明 PNG，建议用设计师提供的 SVG 替换 `site/assets/img/logo-mark*.png`。
+5. **合规**：中国大陆服务器托管需完成 ICP 备案；如已持有增值电信业务经营许可证，可在页脚补充证书信息。
+
+## 维护指南
+
+### 修改文案
+
+所有文案均在 `site/index.html` 中，按区块注释（`<!-- ================= HERO ================= -->` 等）定位即可。
+
+### 修改主色 / 字体 / 间距
+
+`site/assets/css/style.css` 顶部 `:root` 集中管理颜色变量；浅色区块变量以 `--l-` 开头。
+
+### 更新标题宋体子集（修改标题文字后必做）
+
+标题字体为**按用字裁剪的子集**，只包含当前标题出现的汉字。若改动主标题或任意 `.section-title`，请重新生成（否则新字会回退到系统宋体）：
+
+```bash
+python - <<'EOF'
+import re, urllib.parse, urllib.request
+html = open('site/index.html', encoding='utf-8').read()
+texts = re.findall(r'<h1[^>]*>(.*?)</h1>', html, re.S) + re.findall(r'<h2 class="section-title">(.*?)</h2>', html, re.S)
+chars = set('，。、·')
+for t in texts:
+    chars.update(re.sub(r'\s+', '', re.sub(r'<[^>]+>', '', t)))
+text = ''.join(sorted(chars))
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+for w in (700, 900):
+    url = "https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@%d&text=%s&display=swap" % (w, urllib.parse.quote(text))
+    css = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=20).read().decode()
+    m = re.search(r'url\((https://[^)]+)\)', css)
+    data = urllib.request.urlopen(urllib.request.Request(m.group(1), headers={"User-Agent": UA}), timeout=30).read()
+    open('site/assets/fonts/noto-serif-sc-%d.woff2' % w, 'wb').write(data)
+    print('updated', w, len(data), 'bytes')
+EOF
+```
+
+### 交互行为
+
+- 任意带有 `data-prefill="算力租赁 / Token 销售 / 算力设备贸易 / 渠道合作"` 的按钮，点击后会自动选中表单的「合作方向」并高亮对应入口卡片。
+- 选型器数据位于 `site/assets/js/main.js` 的 `MATCHER` 对象。
+- 复制需求单优先使用 Clipboard API，失败时自动选中文本并提示 `Ctrl+C`。
+
+## 内容与素材说明
+
+- 页面**不展示成立时间与注册资本**（已按要求移除，并做过整页文本校验）。
+- 不使用任何未经验证的客户数量、算力规模、价格、折扣、客户案例或品牌合作背书。
+- 公司全称、注册地址、经营范围来自公开工商信息检索（企查猫，2027-01-01），正式场合以营业执照为准。
+- 配图来自 Unsplash（Unsplash License，可免费商用），已本地化存储并统一调色；详见 `docs/03-素材来源与授权.md`。
+- 标题字体 Noto Serif SC 遵循 SIL Open Font License 1.1。
+- 品牌名称、Logo 与业务文案归深圳众桐溯元数智科技有限公司所有；代码结构可复用于本公司其他项目。

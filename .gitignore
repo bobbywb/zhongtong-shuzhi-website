@@ -1,0 +1,16 @@
+# 本地 / 内部文件
+.workbuddy/
+*.log
+Thumbs.db
+.DS_Store
+
+# 聊天记录原文件（仅内部整理使用，禁止提交到公开仓库）
+docs/群聊记录/
+docs/_shots/
+docs/_*.png
+docs/_*.jpg
+docs/_*.py
+docs/_*.txt
+_cap.py
+_dbg.py
+_test.py

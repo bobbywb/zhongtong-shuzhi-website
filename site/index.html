@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>众桐数智｜算力租赁 · Token 销售 · 算力设备贸易</title>
+  <meta name="description" content="众桐数智——一站式 AI 算力服务商。提供 GPU 算力租赁、大模型 Token 销售与算力设备贸易，让企业以更轻的投入，更快跑通 AI 落地。" />
+  <meta name="theme-color" content="#05070d" />
+  <meta property="og:title" content="众桐数智｜溯算力之源，启智能之元" />
+  <meta property="og:description" content="算力随取随用，智能即刻生长。算力租赁 · Token 销售 · 算力设备贸易，一站式 AI 算力服务。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/logo-mark.png" type="image/png" />
+  <link rel="preload" as="image" href="assets/img/hero-datacenter.jpg" />
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/noto-serif-sc-700.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/noto-serif-sc-900.woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- 顶部阅读进度 -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- 导航 -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="众桐数智 首页">
+        <img class="brand-logo" src="assets/img/logo-mark@4x.png" alt="" width="56" height="38" />
+        <span class="brand-text">
+          <b>众桐数智</b>
+          <small>ZHONGTONG SHUZHI</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#business">业务矩阵</a>
+        <a href="#advantages">核心优势</a>
+        <a href="#scenarios">应用场景</a>
+        <a href="#process">合作流程</a>
+        <a href="#about">关于我们</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact">
+        预约方案
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 移动端菜单 -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="移动端导航">
+      <a href="#business"><span>01</span>业务矩阵</a>
+      <a href="#advantages"><span>02</span>核心优势</a>
+      <a href="#scenarios"><span>03</span>应用场景</a>
+      <a href="#process"><span>04</span>合作流程</a>
+      <a href="#about"><span>05</span>关于我们</a>
+      <a href="#contact" class="mobile-cta">预约方案 →</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/hero-datacenter.jpg" alt="" fetchpriority="high" />
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-gridlines" aria-hidden="true"></div>
+      <svg class="hero-rings" viewBox="0 0 820 820" aria-hidden="true">
+        <defs>
+          <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#4fe6cd" stop-opacity="0" />
+            <stop offset="0.5" stop-color="#4fe6cd" stop-opacity="0.85" />
+            <stop offset="1" stop-color="#e9b662" stop-opacity="0" />
+          </linearGradient>
+          <radialGradient id="ringGlow">
+            <stop offset="0" stop-color="#2fd0b2" stop-opacity="0.2" />
+            <stop offset="1" stop-color="#2fd0b2" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <circle cx="410" cy="410" r="390" fill="url(#ringGlow)" />
+        <circle cx="410" cy="410" r="340" fill="none" stroke="rgba(160,230,208,.10)" stroke-width="1" />
+        <circle cx="410" cy="410" r="340" fill="none" stroke="url(#ringGrad)" stroke-width="1.8" stroke-dasharray="280 1856" stroke-linecap="round" transform="rotate(-62 410 410)" />
+        <circle cx="410" cy="410" r="312" fill="none" stroke="rgba(160,230,208,.38)" stroke-width="7" stroke-dasharray="1 26.5" />
+        <circle cx="410" cy="410" r="256" fill="none" stroke="rgba(160,230,208,.12)" stroke-width="1" stroke-dasharray="3 8" />
+        <circle class="ring-spin" cx="410" cy="410" r="256" fill="none" stroke="rgba(233,182,98,.55)" stroke-width="1.6" stroke-dasharray="128 1480" stroke-linecap="round" />
+        <circle cx="410" cy="410" r="172" fill="none" stroke="rgba(160,230,208,.10)" />
+        <circle cx="410" cy="70" r="5" fill="#4fe6cd" />
+        <circle cx="410" cy="70" r="12" fill="none" stroke="rgba(79,230,205,.45)" stroke-width="1" />
+        <circle cx="659" cy="582" r="4" fill="#e9b662" />
+        <circle cx="659" cy="582" r="10" fill="none" stroke="rgba(233,182,102,.5)" stroke-width="1" />
+        <circle cx="161" cy="582" r="4" fill="#4fe6cd" />
+        <circle cx="161" cy="582" r="10" fill="none" stroke="rgba(79,230,205,.45)" stroke-width="1" />
+      </svg>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><i class="pulse"></i>AI COMPUTE INFRASTRUCTURE · 深圳 · 粤港澳大湾区</p>
+          <h1>
+            <span class="line">算力<span class="grad">随取随用</span></span>
+            <span class="line">智能<span class="grad">即刻生长</span></span>
+          </h1>
+          <p class="hero-lead">
+            众桐数智，一站式 AI 算力服务商。以算力租赁、Token 销售、算力设备贸易三大业务，打通从硬件到模型调用的完整链路，让企业以更轻的投入，更快跑通 AI 落地。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#contact">
+              获取专属算力方案
+              <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#matcher">30 秒找到适合的方案</a>
+          </div>
+        </div>
+
+        <div class="hero-rail" role="list">
+          <a href="#business" class="rail-item" role="listitem">
+            <span class="rail-no">01</span>
+            <span class="rail-name">算力租赁</span>
+            <span class="rail-desc">GPU 裸金属 · 弹性集群 · 按需计费</span>
+          </a>
+          <a href="#business" class="rail-item" role="listitem">
+            <span class="rail-no">02</span>
+            <span class="rail-name">Token 销售</span>
+            <span class="rail-desc">主流大模型 · 按量计费 · 即买即用</span>
+          </a>
+          <a href="#business" class="rail-item" role="listitem">
+            <span class="rail-no">03</span>
+            <span class="rail-name">算力设备贸易</span>
+            <span class="rail-desc">整机加速卡 · 选型采购 · 集成交付</span>
+          </a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#marquee" aria-label="向下滚动">
+        <span class="scroll-cue-line"><i></i></span>
+        <em>SCROLL</em>
+      </a>
+    </section>
+
+    <!-- 关键词走马灯 -->
+    <div class="ticker" id="marquee" aria-hidden="true">
+      <div class="ticker-track">
+        <span>GPU 算力租赁</span><i>◆</i>
+        <span>大模型 Token</span><i>◆</i>
+        <span>AI 服务器</span><i>◆</i>
+        <span>推理集群</span><i>◆</i>
+        <span>训练与微调</span><i>◆</i>
+        <span>算力设备集成交付</span><i>◆</i>
+        <span>按量计费</span><i>◆</i>
+        <span>弹性扩容</span><i>◆</i>
+        <span>GPU 算力租赁</span><i>◆</i>
+        <span>大模型 Token</span><i>◆</i>
+        <span>AI 服务器</span><i>◆</i>
+        <span>推理集群</span><i>◆</i>
+        <span>训练与微调</span><i>◆</i>
+        <span>算力设备集成交付</span><i>◆</i>
+        <span>按量计费</span><i>◆</i>
+        <span>弹性扩容</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ================= 业务矩阵 ================= -->
+    <section class="section business" id="business">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span>01</span>BUSINESS MATRIX</p>
+          <h2 class="section-title">三大业务赛道，<br />把算力变成<span class="grad">生产力</span></h2>
+          <p class="section-sub">从底层设备到上层模型调用，以“租赁 + 销售 + 贸易”的组合，覆盖企业 AI 落地的每一个算力环节。</p>
+        </header>
+
+        <!-- Track 01 -->
+        <article class="track reveal" id="track-rental">
+          <div class="track-visual">
+            <div class="visual-frame">
+              <img src="assets/img/ai-chip.jpg" alt="高性能 GPU 加速卡特写" loading="lazy" />
+              <div class="visual-scan" aria-hidden="true"></div>
+              <span class="visual-tag">COMPUTE RENTAL</span>
+              <div class="float-card">
+                <span class="float-dot"></span>
+                <div><b>按需启用</b><small>按卡时 / 包月 / 包年</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="track-body">
+            <div class="track-index"><span>01</span><i>/ 03</i></div>
+            <h3>算力租赁</h3>
+            <p class="track-tagline">从一张卡到一座集群，算力随需启用</p>
+            <p class="track-desc">不必一次性重资产投入。按业务节奏租用 GPU 算力与集群资源，训练、微调、推理全场景适配，资源随负载弹性伸缩，让成本跟着业务走。</p>
+            <ul class="feature-list">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>GPU 裸金属、整机及整机柜租赁</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>按卡时、包月、包年多种计费方式</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>训练、微调、推理集群组网与部署</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>弹性扩容与 7×24 运维监控</li>
+            </ul>
+            <div class="chips">
+              <span>GPU 裸金属</span><span>专属集群</span><span>弹性扩容</span><span>按需计费</span>
+            </div>
+            <a class="link-arrow" href="#contact" data-prefill="算力租赁">获取算力租赁报价
+              <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Track 02 -->
+        <article class="track track-reverse reveal" id="track-token">
+          <div class="track-visual">
+            <div class="visual-frame">
+              <img class="tint-jade" src="assets/img/network-abstract.jpg" alt="抽象神经网络计算节点视觉" loading="lazy" />
+              <div class="visual-scan" aria-hidden="true"></div>
+              <span class="visual-tag">TOKEN COMMERCE</span>
+              <div class="float-card">
+                <span class="float-dot"></span>
+                <div><b>即买即用</b><small>按 Token 用量结算</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="track-body">
+            <div class="track-index"><span>02</span><i>/ 03</i></div>
+            <h3>Token 销售</h3>
+            <p class="track-tagline">像用电一样，用大模型</p>
+            <p class="track-desc">不必自建模型、不必承担闲置算力。按实际调用量购买大模型 Token，从额度采购、统一接入到用量管理，以更低门槛把大模型装进业务。</p>
+            <ul class="feature-list">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>主流大模型 Token 额度供应与续费</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>按量计费与预付费额度包，灵活组合</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>统一接入与多模型选型建议</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>用量可视与成本优化顾问</li>
+            </ul>
+            <div class="chips">
+              <span>按量计费</span><span>额度包</span><span>统一接入</span><span>用量可视</span>
+            </div>
+            <a class="link-arrow" href="#contact" data-prefill="Token 销售">咨询 Token 采购方案
+              <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Track 03 -->
+        <article class="track reveal" id="track-hardware">
+          <div class="track-visual">
+            <div class="visual-frame">
+              <img class="tint-warm" src="assets/img/hardware-trade.jpg" alt="服务器主板与芯片电路特写" loading="lazy" />
+              <div class="visual-scan" aria-hidden="true"></div>
+              <span class="visual-tag">HARDWARE TRADE</span>
+              <div class="float-card">
+                <span class="float-dot"></span>
+                <div><b>按需选型</b><small>选型 · 采购 · 集成交付</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="track-body">
+            <div class="track-index"><span>03</span><i>/ 03</i></div>
+            <h3>算力设备贸易</h3>
+            <p class="track-tagline">从选型到上架，一站式配齐算力硬件</p>
+            <p class="track-desc">围绕 AI 服务器、加速卡、网络与存储，提供选型咨询、整机采购、集成交付与部署调试。采购、租赁、以租代购灵活组合，让硬件投入匹配真实业务周期。</p>
+            <ul class="feature-list">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>AI 服务器整机、GPU 加速卡与模组</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>网络交换、存储与配套基础设施</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>选型咨询、系统集成与部署调试</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>采购、租赁、以租代购灵活可选</li>
+            </ul>
+            <div class="chips">
+              <span>AI 服务器</span><span>加速卡</span><span>集成交付</span><span>租售结合</span>
+            </div>
+            <a class="link-arrow" href="#contact" data-prefill="算力设备贸易">获取设备采购方案
+              <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- 三业务价值链条 -->
+        <div class="value-chain reveal" aria-label="算力价值链">
+          <div class="chain-node"><b>设备</b><small>算力设备贸易</small></div>
+          <span class="chain-arrow" aria-hidden="true"><i></i></span>
+          <div class="chain-node"><b>算力</b><small>算力租赁</small></div>
+          <span class="chain-arrow" aria-hidden="true"><i></i></span>
+          <div class="chain-node"><b>Token</b><small>Token 销售</small></div>
+          <span class="chain-arrow" aria-hidden="true"><i></i></span>
+          <div class="chain-node chain-node-accent"><b>智能</b><small>业务落地</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 核心优势 ================= -->
+    <section class="section advantages" id="advantages">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span>02</span>WHY US</p>
+          <h2 class="section-title">六个理由，<br />让<span class="grad">算力更有把握</span></h2>
+          <p class="section-sub">不止提供资源，更以完整的服务体系，让每一分算力投入都看得见回报。</p>
+        </header>
+
+        <div class="bento">
+          <article class="bento-card bento-main reveal">
+            <div class="bento-copy">
+              <span class="bento-no">A</span>
+              <h3>全链条闭环<br />一站式算力服务</h3>
+              <p>从设备选型采购、算力租赁到 Token 调用，三大业务彼此衔接。同一支团队对接，减少多方协调与重复沟通，让企业把精力留给业务增长。</p>
+            </div>
+            <div class="bento-visual" aria-hidden="true">
+              <svg viewBox="0 0 360 220" class="orbit-svg">
+                <defs>
+                  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#4fe6cd" stop-opacity=".9"/>
+                    <stop offset="1" stop-color="#e9b662" stop-opacity=".35"/>
+                  </linearGradient>
+                  <radialGradient id="coreGrad">
+                    <stop offset="0" stop-color="#6ff0da"/>
+                    <stop offset="1" stop-color="#0fa891"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="180" cy="110" r="92" fill="none" stroke="rgba(255,255,255,.08)"/>
+                <circle cx="180" cy="110" r="62" fill="none" stroke="rgba(255,255,255,.08)" stroke-dasharray="3 5"/>
+                <path d="M180 110 L92 64 M180 110 L268 64 M180 110 L180 186" stroke="url(#lineGrad)" stroke-width="1.2"/>
+                <g class="orbit-node"><circle cx="180" cy="110" r="20" fill="url(#coreGrad)"/><text x="180" y="114" text-anchor="middle">算力</text></g>
+                <g class="orbit-node"><circle cx="92" cy="64" r="16" fill="rgba(79,230,205,.12)" stroke="#4fe6cd" stroke-width="1.2"/><text x="92" y="68" text-anchor="middle" fill="#c9fff2">设备</text></g>
+                <g class="orbit-node"><circle cx="268" cy="64" r="16" fill="rgba(233,182,98,.14)" stroke="#e9b662" stroke-width="1.2"/><text x="268" y="68" text-anchor="middle" fill="#ffe9c2">Token</text></g>
+                <g class="orbit-node"><circle cx="180" cy="186" r="16" fill="rgba(79,230,205,.12)" stroke="#4fe6cd" stroke-width="1.2"/><text x="180" y="190" text-anchor="middle" fill="#c9fff2">应用</text></g>
+              </svg>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <span class="bento-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 7h10M5 12h14M7 17h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>灵活计费</h3>
+            <p>按卡时、按量、包月、包年与预付费额度包自由组合，投入方式随业务周期调整，不为闲置资源买单。</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <span class="bento-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>湾区协同</h3>
+            <p>立足深圳宝安，面向深圳、佛山等粤港澳大湾区城市，贴近制造业与 AI 企业的真实算力场景。</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <span class="bento-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.7 7.5 9 4.3-1.3 7.5-4.5 7.5-9V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>合规经营</h3>
+            <p>经营范围涵盖增值电信、互联网信息服务、数据处理与系统集成等领域，依法依规开展业务。</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <span class="bento-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17 10 11l4 4 6-8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>成本可控</h3>
+            <p>先算清，再投入。结合负载与预算，给出租赁、Token 采购或设备购置的组合建议，成本透明可核。</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <span class="bento-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.5 13.5v6M13.5 16.5h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>全周期交付</h3>
+            <p>需求诊断、方案报价、部署上线到运行维护，专人跟进每一步，把复杂工程拆解为清晰节点。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 应用场景 ================= -->
+    <section class="section scenarios" id="scenarios">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span>03</span>SCENARIOS</p>
+          <h2 class="section-title">算力落地，<span class="grad">不止一种场景</span></h2>
+          <p class="section-sub">从内容生产到工业现场，三大业务组合适配不同阶段的智能升级需求。</p>
+        </header>
+
+        <div class="scenario-grid">
+          <article class="scenario-card reveal">
+            <div class="scenario-top"><span class="scenario-no">01</span>
+              <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 4 17 11l7.5.7-5.7 5 1.7 7.3L14 20.4 8.5 24l1.7-7.3-5.7-5L12 11 14 4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>AIGC 内容生产</h3>
+            <p>文案、图像、视频与设计素材批量生成，按调用量购买 Token，中小团队也能轻松接入。</p>
+            <div class="scenario-tags"><span>Token 销售</span><span>算力租赁</span></div>
+          </article>
+          <article class="scenario-card reveal">
+            <div class="scenario-top"><span class="scenario-no">02</span>
+              <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 2v4M14 22v4M2 14h4M22 14h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>大模型训练与微调</h3>
+            <p>按周期租用 GPU 集群，适配基座模型微调与行业模型训练，训练完即释放，不压资金。</p>
+            <div class="scenario-tags"><span>算力租赁</span><span>设备贸易</span></div>
+          </article>
+          <article class="scenario-card reveal">
+            <div class="scenario-top"><span class="scenario-no">03</span>
+              <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 6h20v13H4zM9 23h10M14 19v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 12h4M15 10h5M8 15h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>智能客服与 Agent</h3>
+            <p>7×24 在线应答、工单分流与业务流程自动化，Token 按量计费，业务高峰弹性扩容。</p>
+            <div class="scenario-tags"><span>Token 销售</span></div>
+          </article>
+          <article class="scenario-card reveal">
+            <div class="scenario-top"><span class="scenario-no">04</span>
+              <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 23V11l7 4V9l6 4V5l6 3v15H5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 19h2M14 19h2M19 19h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>智能制造与质检</h3>
+            <p>面向佛山、深圳等制造业带，以推理算力支撑视觉质检、设备预测性维护与排产优化。</p>
+            <div class="scenario-tags"><span>算力租赁</span><span>Token 销售</span></div>
+          </article>
+          <article class="scenario-card reveal">
+            <div class="scenario-top"><span class="scenario-no">05</span>
+              <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 4 3.5 22h21L14 4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 17h10M11.5 12.5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>科研与教育</h3>
+            <p>高校与科研团队按项目租用算力、按需采购 Token，降低实验与教学的成本门槛。</p>
+            <div class="scenario-tags"><span>算力租赁</span><span>Token 销售</span></div>
+          </article>
+          <article class="scenario-card reveal">
+            <div class="scenario-top"><span class="scenario-no">06</span>
+              <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="5" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10 12 3-3 2.5 2.5L18 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 24h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>数字人与视频渲染</h3>
+            <p>虚拟主播、短视频批量生产与渲染，以弹性 GPU 资源应对波峰波谷明显的创作需求。</p>
+            <div class="scenario-tags"><span>算力租赁</span><span>设备贸易</span></div>
+          </article>
+        </div>
+
+        <!-- 30 秒选型 -->
+        <div class="matcher reveal" id="matcher">
+          <div class="matcher-head">
+            <p class="kicker"><span>✦</span>30 秒选型</p>
+            <h3>不确定该选哪项服务？30 秒找到适合的方向</h3>
+          </div>
+          <div class="matcher-body">
+            <div class="matcher-options" role="group" aria-label="选择你的需求">
+              <button type="button" class="matcher-btn is-active" data-need="train">
+                <span class="matcher-ic">◈</span><b>训练 / 微调模型</b><small>需要稳定的 GPU 集群</small>
+              </button>
+              <button type="button" class="matcher-btn" data-need="token">
+                <span class="matcher-ic">◇</span><b>调用大模型能力</b><small>想让应用快速接入 AI</small>
+              </button>
+              <button type="button" class="matcher-btn" data-need="hardware">
+                <span class="matcher-ic">◆</span><b>采购或升级硬件</b><small>要搭建自己的算力设备</small>
+              </button>
+            </div>
+            <div class="matcher-result" id="matcherResult" aria-live="polite">
+              <span class="matcher-badge">推荐方案 · 01</span>
+              <h4>算力租赁 + 设备贸易</h4>
+              <p>训练与微调看重显存、互联带宽与稳定性。建议按周期租用 GPU 集群，若长期负载确定，可评估设备购置或以租代购。</p>
+              <a class="btn btn-primary btn-sm" href="#contact" data-prefill="算力租赁">获取算力租赁报价 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 合作流程 ================= -->
+    <section class="section process" id="process">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span>04</span>HOW WE WORK</p>
+          <h2 class="section-title">四步协同，<span class="grad">从需求到上线</span></h2>
+          <p class="section-sub">流程清晰、节点可追踪，每一步都有专人负责，让合作高效、透明、可预期。</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="step-no">01</div>
+            <h3>需求诊断</h3>
+            <p>明确业务场景、模型规模、算力预算与上线时间，输出初始判断。</p>
+            <span class="step-tag">1 对 1 沟通</span>
+          </li>
+          <li class="step reveal">
+            <div class="step-no">02</div>
+            <h3>方案与报价</h3>
+            <p>匹配租赁、Token 或设备组合方案，给出透明报价与交付节点。</p>
+            <span class="step-tag">透明报价</span>
+          </li>
+          <li class="step reveal">
+            <div class="step-no">03</div>
+            <h3>签约与交付</h3>
+            <p>完成配置、部署与联调，Token 额度即时开通，设备按期到货上架。</p>
+            <span class="step-tag">快速上线</span>
+          </li>
+          <li class="step reveal">
+            <div class="step-no">04</div>
+            <h3>运营与护航</h3>
+            <p>持续监控资源用量、优化成本，按业务变化随时扩容或调整方案。</p>
+            <span class="step-tag">持续优化</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 关于我们 ================= -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="kicker"><span>05</span>ABOUT US</p>
+          <h2 class="section-title">立足深圳，<br />服务<span class="grad">粤港澳大湾区</span></h2>
+          <p class="about-lead">深圳众桐溯元数智科技有限公司（简称“众桐数智”）注册于深圳市宝安区，聚焦人工智能与算力服务，以算力租赁、Token 销售、算力设备贸易三大业务为核心，帮助企业跨越从“想用 AI”到“用上 AI”的最后一公里。</p>
+          <p class="about-text">我们相信，算力正在成为像水、电、网络一样的基础生产要素。众桐数智以优质、普惠、灵活的算力服务，让制造企业、创业团队与科研机构都能更轻松地拥抱智能时代。</p>
+
+          <dl class="about-facts">
+            <div><dt>公司全称</dt><dd>深圳众桐溯元数智科技有限公司</dd></div>
+            <div><dt>品牌简称</dt><dd>众桐数智</dd></div>
+            <div class="fact-wide"><dt>注册地址</dt><dd>深圳市宝安区松岗街道潭头社区广深路松岗段 2 号综合楼 B 栋 1411</dd></div>
+            <div><dt>服务区域</dt><dd>深圳 · 佛山 · 粤港澳大湾区</dd></div>
+            <div><dt>核心业务</dt><dd>算力租赁 · Token 销售 · 算力设备贸易</dd></div>
+            <div class="fact-wide"><dt>经营范围（节选）</dt><dd>人工智能应用软件开发；云计算装备技术服务；数据处理和存储支持服务；计算机及通讯设备租赁；计算机软硬件及辅助设备批发；信息系统集成服务；集成电路销售；第一类、第二类增值电信业务等。</dd></div>
+          </dl>
+        </div>
+
+        <div class="about-visual reveal">
+          <figure class="about-frame">
+            <img src="assets/img/server-aisle.jpg" alt="数据中心服务器与电路视觉" loading="lazy" />
+            <figcaption>
+              <span class="cap-dot"></span>
+              <div><b>SHENZHEN · BAO'AN</b><small>立足湾区 · 服务制造与 AI 企业</small></div>
+            </figcaption>
+          </figure>
+          <div class="about-badge">
+            <span>3</span>
+            <div><b>大业务赛道</b><small>租赁 · Token · 设备</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 合作入口 ================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span>06</span>GET STARTED</p>
+          <h2 class="section-title">把算力难题，<br />交给<span class="grad">众桐数智</span></h2>
+          <p class="section-sub">选择合作方向并留下需求，我们将结合您的业务场景，匹配算力租赁、Token 采购或设备方案，并给出清晰报价。</p>
+        </header>
+
+        <div class="contact-grid">
+          <aside class="contact-aside reveal">
+            <div class="entry-list" role="list">
+              <button type="button" class="entry-card is-active" data-prefill="算力租赁" role="listitem">
+                <span class="entry-no">01</span>
+                <div><b>算力租赁</b><small>GPU 集群 · 按需计费</small></div>
+                <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="entry-card" data-prefill="Token 销售" role="listitem">
+                <span class="entry-no">02</span>
+                <div><b>Token 销售</b><small>大模型额度 · 按量结算</small></div>
+                <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="entry-card" data-prefill="算力设备贸易" role="listitem">
+                <span class="entry-no">03</span>
+                <div><b>算力设备贸易</b><small>整机采购 · 集成交付</small></div>
+                <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="entry-card" data-prefill="渠道合作" role="listitem">
+                <span class="entry-no">04</span>
+                <div><b>渠道与生态合作</b><small>资源对接 · 联合服务</small></div>
+                <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+
+            <div class="contact-info">
+              <div class="info-row">
+                <span class="info-label">公司地址</span>
+                <p>深圳市宝安区松岗街道潭头社区<br />广深路松岗段 2 号综合楼 B 栋 1411</p>
+              </div>
+              <div class="info-row">
+                <span class="info-label">服务区域</span>
+                <p>深圳 · 佛山 · 粤港澳大湾区</p>
+              </div>
+              <div class="info-row" id="configContact" hidden></div>
+            </div>
+          </aside>
+
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="inquiryForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="fName">姓名 <em>*</em></label>
+                  <input type="text" id="fName" name="name" placeholder="如何称呼您" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="fCompany">公司 / 团队</label>
+                  <input type="text" id="fCompany" name="company" placeholder="公司或团队名称" autocomplete="organization" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="fContact">联系方式 <em>*</em></label>
+                  <input type="text" id="fContact" name="contact" placeholder="手机号 / 微信号 / 邮箱" required />
+                </div>
+                <div class="field">
+                  <label for="fDirection">合作方向 <em>*</em></label>
+                  <div class="select-wrap">
+                    <select id="fDirection" name="direction" required>
+                      <option value="算力租赁">算力租赁</option>
+                      <option value="Token 销售">Token 销售</option>
+                      <option value="算力设备贸易">算力设备贸易</option>
+                      <option value="渠道合作">渠道与生态合作</option>
+                      <option value="其他">其他 / 暂不确定</option>
+                    </select>
+                    <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label for="fBudget">大致预算 / 规模</label>
+                <div class="select-wrap">
+                  <select id="fBudget" name="scale">
+                    <option value="暂不确定">暂不确定，希望获得建议</option>
+                    <option value="小规模试点">小规模试点（少量卡 / 小额试用）</option>
+                    <option value="中等规模">中等规模（集群 / 年度采购）</option>
+                    <option value="大型项目">大型项目（多节点 / 百万级以上）</option>
+                  </select>
+                  <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+              </div>
+              <div class="field">
+                <label for="fMsg">需求描述</label>
+                <textarea id="fMsg" name="message" rows="4" placeholder="例如：计划微调一个 7B 参数模型，需要 8 卡 GPU 运行约 2 周；或月均大模型调用量约若干亿 Token……"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                生成合作需求单
+                <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="form-note">提交即表示同意我们仅将以上信息用于业务联系，不会向第三方披露。</p>
+            </form>
+
+            <div class="form-result" id="formResult" hidden>
+              <div class="result-head">
+                <span class="result-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <h3>需求单已生成</h3>
+                  <p id="resultHint">请复制下方需求单，发送给我们的商务顾问，我们将尽快与您联系。</p>
+                </div>
+              </div>
+              <pre class="result-text" id="resultText"></pre>
+              <div class="result-actions">
+                <button type="button" class="btn btn-primary" id="copyBtn">复制需求单</button>
+                <a class="btn btn-ghost" id="mailBtn" href="#" hidden>通过邮件发送</a>
+                <button type="button" class="btn btn-ghost" id="resetBtn">重新填写</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 页脚 ================= -->
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="众桐数智 首页">
+          <img class="brand-logo" src="assets/img/logo-mark@4x.png" alt="" width="56" height="38" />
+          <span class="brand-text"><b>众桐数智</b><small>ZHONGTONG SHUZHI</small></span>
+        </a>
+        <p>溯算力之源，启智能之元。<br />一站式 AI 算力服务，让算力触手可及。</p>
+      </div>
+      <div class="footer-col">
+        <h4>业务矩阵</h4>
+        <a href="#track-rental">算力租赁</a>
+        <a href="#track-token">Token 销售</a>
+        <a href="#track-hardware">算力设备贸易</a>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <a href="#advantages">核心优势</a>
+        <a href="#scenarios">应用场景</a>
+        <a href="#process">合作流程</a>
+        <a href="#about">关于我们</a>
+      </div>
+      <div class="footer-col">
+        <h4>联系我们</h4>
+        <p class="footer-addr">深圳市宝安区松岗街道潭头社区广深路松岗段 2 号综合楼 B 栋 1411</p>
+        <a href="#contact">在线提交合作需求 →</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2027 深圳众桐溯元数智科技有限公司 版权所有</span>
+      <span>算力租赁 · Token 销售 · 算力设备贸易</span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="返回顶部" hidden>
+    <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 14.5v-11M4.5 8 9 3.5 13.5 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
